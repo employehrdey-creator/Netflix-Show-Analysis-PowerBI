@@ -28,5 +28,7 @@ This project analyzes Netflix movies and TV shows using Power BI to understand c
 - Bar charts
 - Funnel chart
 - Treemap visualization
+<img width="1366" height="768" alt="Screenshot (412)" src="https://github.com/user-attachments/assets/dce234c3-649a-4a6a-ae5f-ad9bfc5ca35c" />
+
 ## Project Objective
 To explore Netflix content trends and generate meaningful insights through interactive data visualization.
